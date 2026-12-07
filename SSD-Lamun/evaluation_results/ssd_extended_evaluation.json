@@ -1,0 +1,18 @@
+{
+    "model": "SSD300-VGG16",
+    "test_images": 172,
+    "map_at_50": 0.3966650366783142,
+    "precision_at_score_050_iou_050": 0.7142857142857143,
+    "recall_at_score_050_iou_050": 0.2604166666666667,
+    "true_positive": 75,
+    "false_positive": 30,
+    "false_negative": 213,
+    "average_inference_seconds_per_image": 0.16875667790855217,
+    "average_inference_ms_per_image": 168.75667790855218,
+    "class_map_at_50": {
+        "Cymodocea rotundata": 0.3347538709640503,
+        "Enhalus acoroides": 0.6346493363380432,
+        "Syringodium isoetifolium": 0.10013959556818008,
+        "Thalassia hemprichii": 0.5171172618865967
+    }
+}
