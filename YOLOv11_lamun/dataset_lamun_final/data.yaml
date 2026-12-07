@@ -1,0 +1,13 @@
+path: C:/Folder_codingan/KB/YOLOv11_lamun/dataset_lamun_final
+
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 4
+
+names:
+  0: Cymodocea_rotundata
+  1: Enhalus_acoroides
+  2: Syringodium_isoetifolium
+  3: Thalassia_hemprichii
