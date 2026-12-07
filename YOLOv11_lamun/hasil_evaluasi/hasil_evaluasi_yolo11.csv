@@ -1,0 +1,11 @@
+Metrik,Nilai,Persentase
+Precision,0.5885,58.85
+Recall,0.5534,55.34
+mAP50,0.5482,54.82
+mAP50-95,0.2579,25.79
+
+Nama Kelas,mAP50-95,Persentase
+Cymodocea_rotundata,0.281,28.1
+Enhalus_acoroides,0.4119,41.19
+Syringodium_isoetifolium,0.0824,8.24
+Thalassia_hemprichii,0.2563,25.63
